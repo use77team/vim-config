@@ -46,3 +46,7 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-11-11
 - Improved error handling in edge cases
+
+## 2026-12-02
+- Fixed minor edge case in input handling
+- Documented config options
