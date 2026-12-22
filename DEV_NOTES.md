@@ -54,3 +54,7 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-16
 - Added type hints to helper functions
 - Added .editorconfig for consistent formatting
+
+## 2026-12-23
+- Updated CI cache strategy
+- Consolidated duplicate helper functions
